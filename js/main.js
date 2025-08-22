@@ -1,0 +1,1 @@
+document.getElementById("world").innerHTML="My First JavaScript"
